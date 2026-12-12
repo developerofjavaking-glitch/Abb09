@@ -1,0 +1,8 @@
+{
+  "name": "PrankBox",
+  "description": "Classic yet premium offline prank simulator for Android featuring animated fake incoming calls, playful alert pop-ups, retro terminal visuals, and an animated offline radar screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

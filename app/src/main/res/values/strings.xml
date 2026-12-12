@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PrankBox</string>
+    <string name="app_tagline">Classic Offline Prank Studio</string>
+    <string name="offline_title">Signal Disconnected</string>
+    <string name="offline_subtitle">No internet connection detected. PrankBox offline radar is standing by—all local prank simulators still work anytime, or reconnect to sync live status.</string>
+    <string name="offline_retry">Retry Connection</string>
+    <string name="offline_continue_local">Continue Offline Mode</string>
+    <string name="offline_preview_on">Offline Demo: ON</string>
+    <string name="offline_preview_off">Preview Offline</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_history">History</string>
+    <string name="nav_about">About</string>
+    <string name="hero_badge">100% LOCAL · SAFE PRANK ENGINE</string>
+    <string name="hero_title">Classic Prank Studio</string>
+    <string name="hero_subtitle">Zero external APIs. Pure on-device animations, ringtones &amp; visual pranks.</string>
+    <string name="mode_fake_call_title">Fake Incoming Call</string>
+    <string name="mode_fake_call_desc">Realistic VIP caller screen with timer, pulse rings, ringtone &amp; haptics.</string>
+    <string name="mode_alert_popup_title">Classic Alert Pop-up</string>
+    <string name="mode_alert_popup_desc">Dramatic on-device prank alerts with animated confetti gotcha reveal.</string>
+    <string name="mode_matrix_scan_title">Retro Matrix Scan</string>
+    <string name="mode_matrix_scan_desc">Classic green/gold terminal rain animation &amp; playful system scan prank.</string>
+    <string name="cd_hero_banner">Classic dark and gold studio banner</string>
+    <string name="cd_caller_avatar">VIP caller silhouette avatar</string>
+    <string name="cd_offline_illustration">Disconnected satellite radar illustration</string>
+    <string name="cd_pulse_gif">Animated classic pulse emblem</string>
+    <string name="cd_offline_gif">Animated offline radar sweep</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

@@ -1,7 +1,0 @@
-app decompile src code এই ফোল্ডারের ভিতরে থাকা সকল কোড পরে দেখো। এটি একটি অ্যাপ এর decompile করা src code আমি এটাকে customize করে আবার apk compile করতে চাই।
-মুলত এটার ui bug fix and ui, animation and extrat best করার জন্য decompile করা। এটাতে animission add করো।pic,gif add করো আর ui better look করো।
-আর একটা better readmd.md ফাইল বানাও যেখানে অ্যাপ এর বিবরণ থাকবে আর সেটাও animate app details, setup detalis,file structire,animation,link,banner,animation,gif থাকবে অ্যাপ এর বিবরণ হিসেবে যেন github এর মতো platfrom এ অ্যাপ এর src কোড দিলে সবাই এটি সম্পকে জানতে পারে।
-আর internet না থাকলে অনেক সুন্দর no internet animation দেখাবে।
-app এর look classic হবে but premuim হবে।
-
-আর এই অ্যাপ দিয়ে কোনো খারাপ কাজ করা হবে না just for prank.
